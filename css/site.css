@@ -160,8 +160,8 @@ footer .top{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap
 footer .line{font-family:var(--fh);font-weight:700;font-size:clamp(28px,3.28vw,46px);line-height:1.08;margin:0 0 18px}
 footer ul{list-style:none;padding:0;margin:0;columns:2;font-size:19px;font-weight:600}
 footer li{margin-bottom:10px}
-footer p{color:#b8c4ce;font-size:16px;max-width:70ch}
-footer .mail{color:var(--rib);font-weight:700;font-size:20px}
+footer p{color:#e6ecf1;font-size:16px;max-width:70ch}
+footer .mail{color:#fff;font-weight:700;font-size:20px}
 .wordmark{font-family:var(--fh);font-weight:700;font-size:clamp(65px,16.56vw,274px);line-height:1.08;color:transparent;-webkit-text-stroke:2px var(--rib);margin:40px 0 0;white-space:nowrap;letter-spacing:0}
 @media(max-width:799px){footer .top{grid-template-columns:minmax(0,1fr)}}
 
@@ -170,7 +170,7 @@ footer .mail{color:var(--rib);font-weight:700;font-size:20px}
 .mhero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(86vh,820px)}
 .mhero .tx{padding:clamp(40px,6vw,96px) max(4vw,18px);display:flex;flex-direction:column;justify-content:center;gap:22px}
 .mhero h1{font-size:clamp(41px,5.74vw,92px)}
-.mhero .sub{font-weight:700;font-size:clamp(24px,2.4vw,32px);line-height:1.15;color:var(--ribd)}
+.mhero .sub{font-weight:700;font-size:clamp(24px,2.4vw,32px);line-height:1.15;color:var(--hb)}
 .mhero figure{margin:0;position:relative;min-height:420px}
 .mhero figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .mhero .ticket{position:absolute;left:24px;right:24px;bottom:24px;display:block;max-width:440px}
